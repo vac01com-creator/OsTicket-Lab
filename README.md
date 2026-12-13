@@ -1,5 +1,5 @@
 # [OsTicket-L ](https://github.com/Nnamdion/OsTicket-Lab)
-# osTicket Help Desk Lab: Complete Beginner's Guide (Windows Intel Edition)
+# osTicket Help Desk Lab: 
 
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![osTicket](https://img.shields.io/badge/osTicket-Help%20Desk-blue)
